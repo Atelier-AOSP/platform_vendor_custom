@@ -49,3 +49,7 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += $(SOURCEBUILT_OVERLAY_DIRS)
 
 # Packages
 include vendor/custom/config/packages.mk
+
+# SEPolicy
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
+    vendor/custom/sepolicy/system_ext/private
