@@ -39,5 +39,13 @@ PRODUCT_COPY_FILES += \
 # GMS
 $(call inherit-product, vendor/google/gms/config.mk)
 
+# Overlays
+SOURCEBUILT_OVERLAY_DIRS := \
+    vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro \
+    vendor/unbundled_google/packages/SystemUIGoogle/overlay/no-rro
+
+PRODUCT_PACKAGE_OVERLAYS += $(SOURCEBUILT_OVERLAY_DIRS)
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += $(SOURCEBUILT_OVERLAY_DIRS)
+
 # Packages
 include vendor/custom/config/packages.mk
