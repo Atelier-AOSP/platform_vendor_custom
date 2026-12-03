@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 aconfig_value_set {
-    name: "aconfig_value_set-vendor_custom-cp2a",
+    name: "aconfig_value_set-vendor_custom-cp4a",
     srcs: [
         "*/Android.bp",
     ],
