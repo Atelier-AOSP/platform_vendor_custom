@@ -53,3 +53,7 @@ include vendor/custom/config/packages.mk
 # SEPolicy
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
     vendor/custom/sepolicy/system_ext/private
+
+# Updater
+PRODUCT_COPY_FILES += \
+    vendor/custom/init/init.lineage-updater.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.lineage-updater.rc

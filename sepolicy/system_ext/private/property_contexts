@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Custom version
+ro.lineage.build.version               u:object_r:custom_version_prop:s0
+ro.lineage.releasetype                 u:object_r:custom_version_prop:s0
+ro.lineage.device                      u:object_r:custom_version_prop:s0
+
+# Recovery update
+persist.vendor.recovery_update         u:object_r:recovery_update_prop:s0

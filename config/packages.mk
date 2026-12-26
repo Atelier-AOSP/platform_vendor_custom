@@ -4,7 +4,8 @@ PRODUCT_PACKAGES += \
     Multiuser \
     SafetyRegulatoryInfo \
     SettingsGoogle \
-    SystemUIGoogle
+    SystemUIGoogle \
+    Updater
 
 ifneq ($(filter %tangorpro,$(TARGET_PRODUCT)),)
 PRODUCT_PACKAGES += \

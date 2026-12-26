@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Custom version
+system_internal_prop(custom_version_prop)
+
+# Recovery update
+system_internal_prop(recovery_update_prop)
