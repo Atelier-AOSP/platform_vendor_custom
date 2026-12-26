@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<config>
+    <!-- Updates come from org.lineageos.updater. GMS would turn SystemUpdateActivity back on. -->
+    <component-override package="com.google.android.gms">
+        <component class="com.google.android.gms.update.SystemUpdateGcmTaskService" enabled="false" />
+        <component class="com.google.android.gms.update.SystemUpdatePersistentListenerService" enabled="false" />
+        <component class="com.google.android.gms.update.SystemUpdateService" enabled="false" />
+        <component class="com.google.android.gms.update.phone.PopupDialog" enabled="false" />
+    </component-override>
+</config>

@@ -54,6 +54,10 @@ include vendor/custom/config/packages.mk
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
     vendor/custom/sepolicy/system_ext/private
 
+# Sysconfig
+PRODUCT_COPY_FILES += \
+    vendor/custom/sysconfig/gms-system-update.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/gms-system-update.xml
+
 # Updater
 PRODUCT_COPY_FILES += \
     vendor/custom/init/init.lineage-updater.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.lineage-updater.rc
